@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "TODO description",
   "type": "module",
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.23.0",
   "devEngines": {
     "runtime": {
       "name": "node",
@@ -29,12 +29,12 @@
     "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.1",
-    "chrome-types": "0.1.464",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "chrome-types": "0.1.465",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
     "globals": "^17.14.0",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   }
 }
