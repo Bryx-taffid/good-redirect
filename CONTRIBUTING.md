@@ -127,6 +127,7 @@ Example for a refactoring from another project, based on
 
 ```
 refactor: Simplify serialize.h's exception handling
+
 Remove the 'state' and 'exceptmask' from serialize.h's stream implementations,
 as well as related methods.
 
