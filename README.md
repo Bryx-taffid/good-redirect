@@ -1,49 +1,45 @@
 # Good Redirect
 
-> ⚠️ **Work in progress:** this project is currently in active development. The features described below are planned and
-> **do not exist yet**.
+## Introduction
 
-Good Redirect is a browser extension designed to help people reduce unwanted online habits.
+> [!WARNING]
+> **Work in progress:** this project is currently in active development. The features described below are planned and
+> **may not exist yet**.
+
+Good Redirect is a Chrome extension designed to help people reduce unwanted online habits.
 
 Instead of relying on willpower at that moment, the extension aims to redirect visits from distracting or harmful
 websites to pages that reinforce healthier choices.
 
-## Why this project exists
+<!--TODO: Add images/visuals as soon as a (working) UI exists-->
 
-Many online behaviors happen quite automatically, but may be bad: gambling, watching porn, or way too much social media.
-Good Redirect aims to prevent you from doing that, by redirecting you from such "bad sites" to better ones.
-Those either remind you why you should not do that bad behavior, or they present you alternatives of what to do instead.
+## Installation
 
-The goal: replacing bad habits with better ones.
+> [!IMPORTANT]
+> There is no way to install Good-Redirect (for end-users) nor to use it.
+> This is because the extension is not programmed yet.
 
-## How it is intended to work
+Installation for developers is described in the [Contributing Guidelines](CONTRIBUTING.md).
 
-After installing the extension, users will be able to:
+## Support
 
-1. Select behavior presets to avoid.
-2. Configure a personal redirect URL for each preset.
-3. Get redirected each time a matching website is opened.
-
-Example:
-
-- A user enables the gambling preset.
-- They set a redirect URL to a helpful video that explains why not to gamble, and why gambling is bad.
-- When they try to open a matching site, Good Redirect sends them to that helpful video instead.
-
-## Planned features
-
-- Presets for common unwanted behavior categories
-- Custom redirect targets per category
-- Simple, focused configuration UI
+If you need help, have questions, etc., feel free to open an issue! Simply describe what your problem is
+and label the issue with *help wanted*.
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution guidelines.
-
-Note that contributions may not be accepted in early stages of the project, because I want to code the browser extension
-on
-myself.
+Please read [CONTRIBUTING.md](./CONTRIBUTING.md) on how to contribute to the project.
+I appreciate every contribution!
 
 ## License
 
 This project is licensed under the terms described in [LICENSE.md](./LICENSE.md).
+
+## Acknowledgement
+
+This README is based on the following templates and guides:
+
+- [Make A Readme](https://www.makeareadme.com/) by [Danny Guo](https://github.com/dguo), licensed under
+the [MIT license](https://github.com/dguo/make-a-readme/blob/main/LICENSE).
+- [README Template](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2)
+by [Billie Thompson](https://github.com/PurpleBooth).
