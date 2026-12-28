@@ -1,5 +1,9 @@
 # Good Redirect
 
+> [!CAUTION]
+> This repository moved to Codeberg. Please visit https://codeberg.org/Bryx-Taffid/good-redirect \
+> There are no updates on GitHub anymore.
+
 ## Introduction
 
 > [!WARNING]
